@@ -12,7 +12,7 @@ depends=(hicolor-icon-theme)
 optdepends=("breeze-icons: fallback for icons Kaze doesn't cover")
 provides=(kaze-icon-theme-git)
 conflicts=(kaze-icon-theme-git)
-options=(!strip)
+options=(!strip !debug)
 
 package() {
     cd "$startdir/../.."
