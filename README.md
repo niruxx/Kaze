@@ -100,7 +100,21 @@ A bigger, bolder bolt, so you can tell you're plugged in even on a small screen.
 
 ## 📦 Install
 
-The easiest way is `optional.sh`, a small script that installs and uninstalls Kaze for you:
+### 📥 Packages
+
+Grab the file for your distro from the [latest release](https://github.com/niruxx/Kaze/releases/latest), then install it from the folder you saved it in:
+
+| Distro | Command |
+|---|---|
+| **Arch Linux** | `sudo pacman -U ./kaze-icon-theme-*.pkg.tar.zst` |
+| **Fedora** | `sudo dnf install ./kaze-icon-theme-*.rpm` |
+| **Debian / Ubuntu** | `sudo apt install ./kaze-icon-theme_*.deb` |
+
+This installs Kaze for everyone on the computer.
+
+### 📜 Install script
+
+On any other distro, or to install it just for yourself, use `optional.sh`:
 
 ```sh
 git clone --depth 1 --branch kaze-next https://github.com/niruxx/Kaze.git
@@ -114,7 +128,9 @@ It opens a menu with these options:
 - 👥 **Install for all users** on the computer, which asks for your admin password
 - 🗑️ **Uninstall** either one
 
-Then open **System Settings → Colors & Themes → Icons** and pick the one you like:
+### 🎯 Pick a variant
+
+Open **System Settings → Colors & Themes → Icons** and pick the one you like:
 
 | Variant | Best for |
 |---|---|
@@ -130,7 +146,7 @@ systemctl --user restart plasma-plasmashell.service
 
 ### 🗑️ Uninstall
 
-Switch to another icon theme first, then run `./optional.sh` again and pick one of the uninstall options.
+Switch to another icon theme first, then remove the `kaze-icon-theme` package, or run `./optional.sh` again if you used the script.
 
 <details>
 <summary><b>🛠️ Prefer to do it by hand?</b></summary>
