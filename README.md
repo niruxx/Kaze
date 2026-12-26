@@ -1,33 +1,149 @@
-## Project Kaze
+<p align="center">
+  <img src="./readme/banner.svg" alt="Kaze, a fresh breeze for your Plasma desktop" width="100%">
+</p>
 
-The Breeze icons, as the default theme icons for KDE 5 and 6, are classic. However, they have gradually fallen behind popular aesthetics. The unofficial project *Kaze* is a refresh of the Breeze theme icons. It won't be very fancy or attractive, but it aims to achieve the classical and universal appeal of the Breeze icons.
+<p align="center">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-2088EE?style=flat-square" alt="License: GPL-3.0"></a>
+  <img src="https://img.shields.io/badge/KDE%20Plasma-6-1D99F3?style=flat-square&logo=kde&logoColor=white" alt="KDE Plasma 6">
+  <img src="https://img.shields.io/badge/variants-dark%20%7C%20light%20%7C%20twilight-5A6978?style=flat-square" alt="Variants: dark, light and twilight">
+</p>
 
-Therefore, Kaze will not adopt highly saturated colors or overwhelming visual effects that cause fatigue. Instead, you will have a sense of familiarity while using it, which is exactly what I am striving for.
+<p align="center">
+  <a href="#-whats-new">What's new</a> •
+  <a href="#-preview">Preview</a> •
+  <a href="#-install">Install</a> •
+  <a href="#-contributing">Contributing</a> •
+  <a href="#-credits">Credits</a>
+</p>
 
-Here are some of the previews:
+**Kaze** (風, Japanese for "wind") is an unofficial refresh of KDE's Breeze icons. It keeps the shapes you already know and gives them a cleaner, more modern look, without loud colors or heavy effects that get tiring after a day of use. 🍃
 
-#### Screenshot
+> [!NOTE]
+> This is a fork of [2O48/Kaze](https://github.com/2O48/Kaze). The changes below have also been sent to the original project as pull requests.
 
-![Screenshot](./readme/Screenshot_20240626_211509.png)
+## ✨ What's new
 
-#### Apps
+### 🎨 Folders that match your accent color
 
-![Apps](./readme/Apps.png)
+Pick an accent color in Plasma and your folders follow along. Want one folder to stay the same? `folder-blue` and `folder-yellow` never change.
 
-#### IANA Media Types
+<p align="center">
+  <img src="./readme/accent.svg" alt="Folders changing with the accent color" width="90%">
+</p>
 
-![MimeTypes](./readme/Mimetypes.png)
+### 🔔 A system tray that finally looks consistent
 
-#### Places
+Colorful icons in the popup, clean outlines on the panel, and it works with display scaling too.
 
-![Places](./readme/Places.png)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./readme/tray-dark.png">
+    <img src="./readme/tray-light.png" alt="Tray icons in the popup and on the panel" width="90%">
+  </picture>
+</p>
 
-#### Preferences
+### 🔋 Charging you can see at a glance
 
-![Preferences](./readme/Preferences.png)
+A bigger, bolder bolt, so you can tell you're plugged in even on a small screen.
 
-#### Actions
+<p align="center">
+  <img src="./readme/charging.svg" alt="Battery charging from empty to full" width="45%">
+</p>
 
-![Actions](./readme/Actions.png)
+### 🧩 And a few more
 
-If you are interested in contributing to the design and development, feel free to check the Figma template link [here](https://www.figma.com/design/WlM3gZ8lQ5zjlbzAaAKAIK/Kaze-icons?node-id=0-1&t=N9k8vPa9Q6y2NoLT-1), or submit a Pull Request :)
+- ❄️ **Hibernate** has its own snowflake icon, so it no longer looks the same as Suspend
+- 📐 **Projects** folder icon, for the new folder in your home directory
+- ⛅ **Weather** icons for every condition, day and night
+
+## 🖼️ Preview
+
+<details open>
+<summary><b>🚀 Apps</b></summary>
+<br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./readme/apps-dark.png">
+    <img src="./readme/apps-light.png" alt="App icons" width="90%">
+  </picture>
+</p>
+</details>
+
+<details open>
+<summary><b>🌦️ Weather, power and devices</b></summary>
+<br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./readme/status-dark.png">
+    <img src="./readme/status-light.png" alt="Weather, power and device icons" width="90%">
+  </picture>
+</p>
+</details>
+
+<details>
+<summary><b>📄 File types</b></summary>
+<br>
+<p align="center"><img src="./readme/Mimetypes.png" alt="File type icons" width="90%"></p>
+</details>
+
+<details>
+<summary><b>⚙️ Preferences</b></summary>
+<br>
+<p align="center"><img src="./readme/Preferences.png" alt="Preferences icons" width="90%"></p>
+</details>
+
+<details>
+<summary><b>🖱️ Actions</b></summary>
+<br>
+<p align="center"><img src="./readme/Actions.png" alt="Action icons" width="90%"></p>
+</details>
+
+## 📦 Install
+
+```sh
+git clone --depth 1 --branch kaze-next https://github.com/niruxx/Kaze.git
+mkdir -p ~/.local/share/icons
+cp -r Kaze/Kaze-* ~/.local/share/icons/
+```
+
+Then open **System Settings → Colors & Themes → Icons** and pick the one you like:
+
+| Variant | Best for |
+|---|---|
+| 🌙 **Kaze-dark** | Dark color schemes |
+| ☀️ **Kaze-light** | Light color schemes |
+| 🌆 **Kaze-twilight** | Switching between the two. Its symbolic icons follow your color scheme |
+
+If the panel still shows old icons, log out and back in, or restart Plasma:
+
+```sh
+systemctl --user restart plasma-plasmashell.service
+```
+
+<details>
+<summary><b>🗑️ Uninstall</b></summary>
+<br>
+
+Switch to another icon theme first, then run:
+
+```sh
+rm -r ~/.local/share/icons/Kaze-{dark,light,twilight}
+```
+
+</details>
+
+## 🤝 Contributing
+
+Spotted a missing icon, or one that looks out of place? [Open an issue](https://github.com/2O48/Kaze/issues) with a screenshot and, if you can, the icon's name.
+
+If you'd like to draw something yourself, the original [Figma template](https://www.figma.com/design/WlM3gZ8lQ5zjlbzAaAKAIK/Kaze-icons?node-id=0-1&t=N9k8vPa9Q6y2NoLT-1) is a great place to start.
+
+## 💙 Credits
+
+- [2O48](https://github.com/2O48), who created Kaze and drew most of what you see here
+- [Everyone who has contributed](https://github.com/2O48/Kaze/graphs/contributors) to the original project
+- The [KDE Breeze](https://invent.kde.org/frameworks/breeze-icons) team, for the icons that started it all
+
+## 📜 License
+
+Kaze is available under the [GPL-3.0](./LICENSE) license. This fork has been modified from the original since December 2026, and the commit history shows what changed.
