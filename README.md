@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./readme/banner.svg" alt="Kaze, a fresh breeze for your Plasma desktop" width="100%">
+  <img src="./readme/banner.svg" alt="Kaze icons on a Plasma desktop" width="100%">
 </p>
 
 <p align="center">
