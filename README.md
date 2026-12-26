@@ -100,11 +100,19 @@ A bigger, bolder bolt, so you can tell you're plugged in even on a small screen.
 
 ## 📦 Install
 
+The easiest way is `optional.sh`, a small script that installs and uninstalls Kaze for you:
+
 ```sh
 git clone --depth 1 --branch kaze-next https://github.com/niruxx/Kaze.git
-mkdir -p ~/.local/share/icons
-cp -r Kaze/Kaze-* ~/.local/share/icons/
+cd Kaze
+./optional.sh
 ```
+
+It opens a menu with these options:
+
+- 👤 **Install for me only**, no admin password needed
+- 👥 **Install for all users** on the computer, which asks for your admin password
+- 🗑️ **Uninstall** either one
 
 Then open **System Settings → Colors & Themes → Icons** and pick the one you like:
 
@@ -120,11 +128,22 @@ If the panel still shows old icons, log out and back in, or restart Plasma:
 systemctl --user restart plasma-plasmashell.service
 ```
 
+### 🗑️ Uninstall
+
+Switch to another icon theme first, then run `./optional.sh` again and pick one of the uninstall options.
+
 <details>
-<summary><b>🗑️ Uninstall</b></summary>
+<summary><b>🛠️ Prefer to do it by hand?</b></summary>
 <br>
 
-Switch to another icon theme first, then run:
+Install:
+
+```sh
+mkdir -p ~/.local/share/icons
+cp -r Kaze-* ~/.local/share/icons/
+```
+
+Uninstall:
 
 ```sh
 rm -r ~/.local/share/icons/Kaze-{dark,light,twilight}
