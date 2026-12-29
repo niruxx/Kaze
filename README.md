@@ -128,6 +128,12 @@ It opens a menu with these options:
 - 👥 **Install for all users** on the computer, which asks for your admin password
 - 🗑️ **Uninstall** either one
 
+> [!NOTE]
+> **Installing a package after using `optional.sh` or copying the icons by hand?** Remove that copy first, or the old icons may keep showing. Use either the script or the package, not both.
+>
+> - Installed just for you: `./optional.sh uninstall`
+> - Installed for all users: `./optional.sh uninstall --system`
+
 ### 🎯 Pick a variant
 
 Open **System Settings → Colors & Themes → Icons** and pick the one you like:
